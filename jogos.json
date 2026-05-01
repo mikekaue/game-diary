@@ -1,0 +1,20 @@
+[
+    {
+        "titulo": "Portal",
+        "plataforma": "Steam",
+        "status": "jogando",
+        "nota": 7.0
+    },
+    {
+        "titulo": "Silent Hill",
+        "plataforma": "Playstation",
+        "status": "zerado",
+        "nota": 8.0
+    },
+    {
+        "titulo": "Marvel's Spider-Man",
+        "plataforma": "Playstation 4",
+        "status": "zerado",
+        "nota": 9.0
+    }
+]
